@@ -1,0 +1,15 @@
+{
+ "dti_0.8mm/dti_13canais": {
+  "shape": [
+   200,
+   275,
+   275,
+   13
+  ],
+  "dtype": "float16",
+  "files": [
+   "dti_0.8mm/dti_13canais.npz"
+  ],
+  "note": "DTI registrado (13 volumes: b0 e direções)"
+ }
+}

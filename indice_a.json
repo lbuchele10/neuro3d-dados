@@ -1,0 +1,75 @@
+{
+ "grade_0.5mm/t1": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "float16",
+  "files": [
+   "grade_0.5mm/t1.parte0.npz",
+   "grade_0.5mm/t1.parte1.npz"
+  ],
+  "note": "T1w original 250 um, média em blocos 2x2x2"
+ },
+ "grade_0.5mm/tof250": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "float16",
+  "files": [
+   "grade_0.5mm/tof250.npz"
+  ],
+  "note": "TOF 250 um registrada, média 2x"
+ },
+ "grade_0.5mm/mascara_cerebro": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "bool",
+  "files": [
+   "grade_0.5mm/mascara_cerebro.npz"
+  ],
+  "note": "brainmask_ds2"
+ },
+ "grade_0.5mm/superficie_cortical_seg": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "bool",
+  "files": [
+   "grade_0.5mm/superficie_cortical_seg.npz"
+  ],
+  "note": "brainseg_ds2"
+ },
+ "grade_0.5mm/arterias": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "bool",
+  "files": [
+   "grade_0.5mm/arterias.npz"
+  ],
+  "note": "arteries_ds2"
+ },
+ "grade_0.5mm/vasos_tof_bruto": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "bool",
+  "files": [
+   "grade_0.5mm/vasos_tof_bruto.npz"
+  ],
+  "note": "vessels_ds2"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "grade_0.5mm/t2": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "float16",
+  "files": [
+   "grade_0.5mm/t2.parte0.npz",
+   "grade_0.5mm/t2.parte1.npz"
+  ],
+  "note": "T2w registrada à T1, média 2x"
+ }
+}

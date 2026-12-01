@@ -1,0 +1,14 @@
+{
+ "grade_0.5mm/qsm": {
+  "shape": [
+   320,
+   440,
+   440
+  ],
+  "dtype": "float16",
+  "files": [
+   "grade_0.5mm/qsm.npz"
+  ],
+  "note": "QSM registrado à T1, média 2x"
+ }
+}

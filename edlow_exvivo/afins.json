@@ -1,0 +1,198 @@
+{
+ "afins": {
+  "mni_0.5mm": [
+   [
+    0.5,
+    0.0,
+    0.0,
+    -98.1999740600586
+   ],
+   [
+    0.0,
+    0.5,
+    0.0,
+    -134.19998168945312
+   ],
+   [
+    0.0,
+    0.0,
+    0.5,
+    -72.19996643066406
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hipocampo_E": [
+   [
+    0.20000000298023224,
+    0.0,
+    0.0,
+    -42.04997932910919
+   ],
+   [
+    0.0,
+    0.20000000298023224,
+    0.0,
+    -45.049986466765404
+   ],
+   [
+    0.0,
+    0.0,
+    0.20000000298023224,
+    -32.04997956752777
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hipocampo_D": [
+   [
+    0.20000000298023224,
+    0.0,
+    0.0,
+    13.950021505355835
+   ],
+   [
+    0.0,
+    0.20000000298023224,
+    0.0,
+    -45.049986466765404
+   ],
+   [
+    0.0,
+    0.0,
+    0.20000000298023224,
+    -32.04997956752777
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nucleos_profundos": [
+   [
+    0.20000000298023224,
+    0.0,
+    0.0,
+    -35.04997922480106
+   ],
+   [
+    0.0,
+    0.20000000298023224,
+    0.0,
+    -32.04998627305031
+   ],
+   [
+    0.0,
+    0.0,
+    0.20000000298023224,
+    -22.04997941851616
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tronco_cerebelo": [
+   [
+    0.20000000298023224,
+    0.0,
+    0.0,
+    -50.04997944831848
+   ],
+   [
+    0.0,
+    0.20000000298023224,
+    0.0,
+    -92.04998716711998
+   ],
+   [
+    0.0,
+    0.0,
+    0.20000000298023224,
+    -72.04998016357422
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ "index": {
+  "edlow_exvivo/mni_0.5mm": {
+   "shape": [
+    395,
+    467,
+    379
+   ],
+   "dtype": "float16",
+   "files": [
+    "edlow_exvivo/mni_0.5mm.npz"
+   ],
+   "note": "Edlow 2019 FLASH25 sintetizado, ex vivo 7T, em MNI, 0,5 mm"
+  },
+  "edlow_exvivo/recorte_0.2mm_hipocampo_E": {
+   "shape": [
+    141,
+    216,
+    191
+   ],
+   "dtype": "float16",
+   "files": [
+    "edlow_exvivo/recorte_0.2mm_hipocampo_E.npz"
+   ],
+   "note": "Edlow 2019, recorte 0,2 mm em MNI, caixa mm (-42, -14),(-45, -2),(-32, 6)"
+  },
+  "edlow_exvivo/recorte_0.2mm_hipocampo_D": {
+   "shape": [
+    141,
+    216,
+    191
+   ],
+   "dtype": "float16",
+   "files": [
+    "edlow_exvivo/recorte_0.2mm_hipocampo_D.npz"
+   ],
+   "note": "Edlow 2019, recorte 0,2 mm em MNI, caixa mm (14, 42),(-45, -2),(-32, 6)"
+  },
+  "edlow_exvivo/recorte_0.2mm_nucleos_profundos": {
+   "shape": [
+    351,
+    311,
+    221
+   ],
+   "dtype": "float16",
+   "files": [
+    "edlow_exvivo/recorte_0.2mm_nucleos_profundos.npz"
+   ],
+   "note": "Edlow 2019, recorte 0,2 mm em MNI, caixa mm (-35, 35),(-32, 30),(-22, 22)"
+  },
+  "edlow_exvivo/recorte_0.2mm_tronco_cerebelo": {
+   "shape": [
+    501,
+    411,
+    371
+   ],
+   "dtype": "float16",
+   "files": [
+    "edlow_exvivo/recorte_0.2mm_tronco_cerebelo.parte0.npz",
+    "edlow_exvivo/recorte_0.2mm_tronco_cerebelo.parte1.npz",
+    "edlow_exvivo/recorte_0.2mm_tronco_cerebelo.parte2.npz"
+   ],
+   "note": "Edlow 2019, recorte 0,2 mm em MNI, caixa mm (-50, 50),(-92, -10),(-72, 2)"
+  }
+ }
+}

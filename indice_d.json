@@ -1,0 +1,171 @@
+{
+ "grade_1mm/dura": {
+  "shape": [
+   160,
+   220,
+   220
+  ],
+  "dtype": "bool",
+  "files": [
+   "grade_1mm/dura.npz"
+  ],
+  "note": "dura modelada (casca suave +1,5 mm)"
+ },
+ "grade_1mm/dist_dura": {
+  "shape": [
+   160,
+   220,
+   220
+  ],
+  "dtype": "float16",
+  "files": [
+   "grade_1mm/dist_dura.npz"
+  ],
+  "note": "distância à dura em mm"
+ },
+ "grade_1mm/hematoma_subdural_T": {
+  "shape": [
+   160,
+   220,
+   220
+  ],
+  "dtype": "float16",
+  "files": [
+   "grade_1mm/hematoma_subdural_T.npz"
+  ],
+  "note": "espessura do HSD simulado (mm)"
+ },
+ "roi_0.25mm/t1": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "float16",
+  "files": [
+   "roi_0.25mm/t1.npz"
+  ],
+  "note": "ROI de núcleos profundos, 250 um"
+ },
+ "roi_0.25mm/t2": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "float16",
+  "files": [
+   "roi_0.25mm/t2.npz"
+  ],
+  "note": "ROI de núcleos profundos, 250 um"
+ },
+ "roi_0.25mm/qsm": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "float16",
+  "files": [
+   "roi_0.25mm/qsm.npz"
+  ],
+  "note": "ROI de núcleos profundos, 250 um"
+ },
+ "roi_0.25mm/rotulo_RN_R": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_RN_R.npz"
+  ],
+  "note": "segmentação QSM"
+ },
+ "roi_0.25mm/rotulo_RN_L": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_RN_L.npz"
+  ],
+  "note": "segmentação QSM"
+ },
+ "roi_0.25mm/rotulo_STN_R": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_STN_R.npz"
+  ],
+  "note": "segmentação QSM"
+ },
+ "roi_0.25mm/rotulo_SN_R": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_SN_R.npz"
+  ],
+  "note": "segmentação QSM"
+ },
+ "roi_0.25mm/rotulo_STN_L": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_STN_L.npz"
+  ],
+  "note": "segmentação QSM"
+ },
+ "roi_0.25mm/rotulo_SN_L": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_SN_L.npz"
+  ],
+  "note": "segmentação QSM"
+ },
+ "dti_0.8mm/fa": {
+  "shape": [
+   200,
+   275,
+   275
+  ],
+  "dtype": "float16",
+  "files": [
+   "dti_0.8mm/fa.npz"
+  ],
+  "note": "FA, espaço do mundo da T1"
+ },
+ "dti_0.8mm/fa_cor": {
+  "shape": [
+   200,
+   275,
+   275,
+   3
+  ],
+  "dtype": "uint8",
+  "files": [
+   "dti_0.8mm/fa_cor.npz"
+  ],
+  "note": "FA colorido RGB"
+ }
+}
