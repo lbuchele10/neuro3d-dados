@@ -41,3 +41,10 @@ Observação sobre espaços: Lüsebrink e Bollmann estão cada um no espaço do 
 No vídeo, a nota curta (ex.: "Cérebro real de voluntário saudável (RM 7 Tesla, Lüsebrink et al., 2021). Hematoma e cirurgia simulados."). Na legenda do Instagram, ao final:
 
 > Imagens: reconstrução 3D a partir de dados reais de pesquisa em ressonância de 7 Tesla [créditos da tabela]. Lesões e procedimentos são simulações educativas. Exames de pesquisa em 7 Tesla não substituem os exames clínicos (1,5 ou 3 Tesla) nem a avaliação médica individual.
+
+## Derivados nossos (30/nov/2026)
+
+- `registro/mni_para_lusebrink_afim.npy`: matriz afim 4×4 que leva coordenadas MNI (ICBM 2009) ao cérebro Lüsebrink, ajustada pela sobreposição do cérebro e dos ventrículos (atlas Allen). Validação: o núcleo subtalâmico do ATAG cai a cerca de 2 mm do núcleo subtalâmico real do QSM. Use para trazer HCP-1065, ATAG, Allen e Edlow ao cérebro 7T.
+- `segmentacoes/perfurantes_esq_0.25mm.npz`: artérias perfurantes lenticuloestriadas esquerdas segmentadas na angiografia TOF de 250 µm (limiar com histerese), com a afim.
+- `segmentacoes/hipocampos_0.5mm.npz`: hipocampos segmentados na T1 7T com o atlas Allen registrado como guia e refino por intensidade.
+- Correção: os rótulos `rotulo_SN/STN/RN_L/R` estavam com o lado trocado; agora L = x negativo (esquerdo, RAS).

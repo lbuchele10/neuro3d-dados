@@ -71,18 +71,6 @@
   ],
   "note": "ROI de núcleos profundos, 250 um"
  },
- "roi_0.25mm/rotulo_RN_R": {
-  "shape": [
-   300,
-   260,
-   160
-  ],
-  "dtype": "bool",
-  "files": [
-   "roi_0.25mm/rotulo_RN_R.npz"
-  ],
-  "note": "segmentação QSM"
- },
  "roi_0.25mm/rotulo_RN_L": {
   "shape": [
    300,
@@ -93,9 +81,9 @@
   "files": [
    "roi_0.25mm/rotulo_RN_L.npz"
   ],
-  "note": "segmentação QSM"
+  "note": "segmentação QSM; lado conferido pela coordenada x (RAS): L = x negativo"
  },
- "roi_0.25mm/rotulo_STN_R": {
+ "roi_0.25mm/rotulo_RN_R": {
   "shape": [
    300,
    260,
@@ -103,21 +91,9 @@
   ],
   "dtype": "bool",
   "files": [
-   "roi_0.25mm/rotulo_STN_R.npz"
+   "roi_0.25mm/rotulo_RN_R.npz"
   ],
-  "note": "segmentação QSM"
- },
- "roi_0.25mm/rotulo_SN_R": {
-  "shape": [
-   300,
-   260,
-   160
-  ],
-  "dtype": "bool",
-  "files": [
-   "roi_0.25mm/rotulo_SN_R.npz"
-  ],
-  "note": "segmentação QSM"
+  "note": "segmentação QSM; lado conferido pela coordenada x (RAS): L = x negativo"
  },
  "roi_0.25mm/rotulo_STN_L": {
   "shape": [
@@ -129,7 +105,7 @@
   "files": [
    "roi_0.25mm/rotulo_STN_L.npz"
   ],
-  "note": "segmentação QSM"
+  "note": "segmentação QSM; lado conferido pela coordenada x (RAS): L = x negativo"
  },
  "roi_0.25mm/rotulo_SN_L": {
   "shape": [
@@ -141,7 +117,31 @@
   "files": [
    "roi_0.25mm/rotulo_SN_L.npz"
   ],
-  "note": "segmentação QSM"
+  "note": "segmentação QSM; lado conferido pela coordenada x (RAS): L = x negativo"
+ },
+ "roi_0.25mm/rotulo_STN_R": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_STN_R.npz"
+  ],
+  "note": "segmentação QSM; lado conferido pela coordenada x (RAS): L = x negativo"
+ },
+ "roi_0.25mm/rotulo_SN_R": {
+  "shape": [
+   300,
+   260,
+   160
+  ],
+  "dtype": "bool",
+  "files": [
+   "roi_0.25mm/rotulo_SN_R.npz"
+  ],
+  "note": "segmentação QSM; lado conferido pela coordenada x (RAS): L = x negativo"
  },
  "dti_0.8mm/fa": {
   "shape": [
