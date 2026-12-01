@@ -1,0 +1,24 @@
+# Markups fiducial file version = 4.11
+# CoordinateSystem = RAS
+# columns = id,x,y,z,ow,ox,oy,oz,vis,sel,lock,label,desc,associatedNodeID
+vtkMRMLMarkupsFiducialNode_10,5.329,-1.974,-3.017,0,0,0,1,0,1,1,SSC_post-1,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,7.138,-4.064,-2.364,0,0,0,1,0,1,1,SSC_post-2,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,8.563,-5.313,0.303,0,0,0,1,0,1,1,SSC_post-3,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,6.739,-4.551,2.784,0,0,0,1,0,1,1,SSC_post-4,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,4.571,-3.083,2.876,0,0,0,1,0,1,1,SSC_post-5,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,3.952,-1.309,-0.422,0,0,0,1,0,1,1,SSC_post_H_inner,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,9.27,-5.673,0.445,0,0,0,1,0,1,1,SSC_post_H_outer,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,6.986,-3.429,-3.569,0,0,0,1,0,1,1,SSC_post_W_1,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,5.467,-3.873,3.786,0,0,0,1,0,1,1,SSC_post_W_2,,vtkMRMLScalarVolumeNode4
+vtkMRMLMarkupsFiducialNode_10,5.4,-1.85,-3.889,0,0,0,1,0,1,1,SSC_post_innerW_1_out,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,5.251,-2.106,-2.187,0,0,0,1,0,1,1,SSC_post_innerW_1_in,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,9.114,-5.744,0.449,0,0,0,1,0,1,1,SSC_post_innerW_2_out,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,7.952,-4.706,0.243,0,0,0,1,0,1,1,SSC_post_innerW_2_in,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,4.416,-3.109,3.579,0,0,0,1,0,1,1,SSC_post_innerW_3_out,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,4.779,-3.074,2.05,0,0,0,1,0,1,1,SSC_post_innerW_3_in,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,5.753,-1.508,-2.924,0,0,0,1,0,1,1,SSC_post_innerH_1_up,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,4.857,-2.468,-3.109,0,0,0,1,0,1,1,SSC_post_innerH_1_down,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,8.979,-4.801,0.333,0,0,0,1,0,1,1,SSC_post_innerH_2_up,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,8.159,-5.767,0.281,0,0,0,1,0,1,1,SSC_post_innerH_2_down,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,5.101,-2.644,3.024,0,0,0,1,0,1,1,SSC_post_innerH_3_up,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_10,4.132,-3.511,2.784,0,0,0,1,0,1,1,SSC_post_innerH_3_down,,vtkMRMLScalarVolumeNode3

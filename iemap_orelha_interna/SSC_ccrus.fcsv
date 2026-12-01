@@ -1,0 +1,11 @@
+# Markups fiducial file version = 4.11
+# CoordinateSystem = RAS
+# columns = id,x,y,z,ow,ox,oy,oz,vis,sel,lock,label,desc,associatedNodeID
+vtkMRMLMarkupsFiducialNode_65,3.9,-0.475,0.699,0,0,0,1,0,1,1,SSC_ccrus_L_1,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,-1.886,2.426,0,0,0,1,0,1,1,SSC_ccrus_L_2,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,0.237,1.345,0,0,0,1,0,1,1,SSC_ccrus_W1_1,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,-1.358,0,0,0,0,1,0,1,1,SSC_ccrus_W1_2,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,-0.554,2.281,0,0,0,1,0,1,1,SSC_ccrus_W2_1,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,-1.952,1.174,0,0,0,1,0,1,1,SSC_ccrus_W2_2,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,-0.976,3.204,0,0,0,1,0,1,1,SSC_ccrus_W3_1,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_65,3.9,-2.69,1.807,0,0,0,1,0,1,1,SSC_ccrus_W3_2,,vtkMRMLScalarVolumeNode3

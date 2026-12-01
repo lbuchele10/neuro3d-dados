@@ -48,3 +48,14 @@ No vídeo, a nota curta (ex.: "Cérebro real de voluntário saudável (RM 7 Tesl
 - `segmentacoes/perfurantes_esq_0.25mm.npz`: artérias perfurantes lenticuloestriadas esquerdas segmentadas na angiografia TOF de 250 µm (limiar com histerese), com a afim.
 - `segmentacoes/hipocampos_0.5mm.npz`: hipocampos segmentados na T1 7T com o atlas Allen registrado como guia e refino por intensidade.
 - Correção: os rótulos `rotulo_SN/STN/RN_L/R` estavam com o lado trocado; agora L = x negativo (esquerdo, RAS).
+
+## Orelha interna e via auditiva (conferido em 1/dez/2026, para a futura série de tinnitus e vertigem)
+
+| Base | Situação | Licença | Crédito na legenda |
+|---|---|---|---|
+| **IE-Map** (Ahmadi et al., Sci Rep 2021) | **Incorporado** em `iemap_orelha_interna/`: modelo da orelha interna feito a partir de RM de 126 orelhas (63 voluntários), modelos 3D de cóclea, vestíbulo, utrículo, sáculo e canais semicirculares, rotulados, além de T1, T2 e CISS a 0,2 mm. Os volumes de TC e micro-TC (cerca de 120 MB cada) ficaram de fora; estão no [Zenodo 10625570](https://zenodo.org/records/10625570). | CC BY 4.0 | "Orelha interna: IE-Map, Ahmadi et al., Sci Rep 2021 (CC BY 4.0)" |
+| **OpenEar** (Sieber et al., Sci Data 2019; Zenodo 1473724) | Real e excelente: oito ossos temporais com cor verdadeira de micro-cortes, incluindo ossículos, nervos e membrana basilar. Cada peça tem de 4 a 14 GB; baixar só os modelos 3D de uma peça quando a série começar. | CC BY 4.0 | "Osso temporal: OpenEar, Sieber et al., Sci Data 2019 (CC BY 4.0)" |
+| **SPL Inner Ear Atlas** (Bartling, Jakab, Kikinis) | Real, baseado em TC de painel plano. Redundante com IE-Map e OpenEar. | Termos do SPL | — |
+| **OpenNeuro ds008460** (Gurer et al., 2026) | Real: mapeamento tonotópico do córtex auditivo em 7T. Útil para mostrar as faixas de frequência no tinnitus. Baixar quando a série começar. | CC0 | "Córtex auditivo 7T: Gurer et al., OpenNeuro ds008460 (CC0)" |
+| **OpenNeuro ds001942** (Sitek, Gulban et al., eLife 2019) | Real: via auditiva subcortical em 7T (colículo inferior, corpo geniculado medial). Baixar quando a série começar. | CC0 | "Via auditiva 7T: Sitek et al., eLife 2019 (OpenNeuro ds001942, CC0)" |
+| **OpenNeuro ds009047** | **Não encontrado**: o OpenNeuro nega acesso a esse número (inexistente ou privado). Não usar. | — | — |

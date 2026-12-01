@@ -1,0 +1,24 @@
+# Markups fiducial file version = 4.11
+# CoordinateSystem = RAS
+# columns = id,x,y,z,ow,ox,oy,oz,vis,sel,lock,label,desc,associatedNodeID
+vtkMRMLMarkupsFiducialNode_4,8.392,3.093,1.249,0,0,0,1,0,1,1,SSC_lat-1,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.184,1.432,0.959,0,0,0,1,0,1,1,SSC_lat-2,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.145656396649779,-0.7564944608858895,0.5127379102396663,0,0,0,1,0,1,1,SSC_lat-3,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,8.086,-1.966,0.484,0,0,0,1,0,1,1,SSC_lat-4,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,5.543,-1.124,0.21,0,0,0,1,0,1,1,SSC_lat-5,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,6.392,1.154,0.653,0,0,0,1,0,1,1,SSC_lat_H_inner,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.839,-1.151,0.638,0,0,0,1,0,1,1,SSC_lat_H_outer,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,7.669,-2.877,0.363,0,0,0,1,0,1,1,SSC_lat_W_1,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.094,3.137,1.42,0,0,0,1,0,1,1,SSC_lat_W_2,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,6.109,-0.397,0.364,0,0,0,1,0,1,1,SSC_lat_innerW_1_in,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,5.138,-1.816,0.074,0,0,0,1,0,1,1,SSC_lat_innerW_1_out,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,9.353,-0.506,0.62,0,0,0,1,0,1,1,SSC_lat_innerW_2_in,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.812,-1.178,0.624,0,0,0,1,0,1,1,SSC_lat_innerW_2_out,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,8.758691787719727,1.591962218284607,0.9083724617958069,0,0,0,1,0,1,1,SSC_lat_innerW_3_in,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,9.712208856632692,3.5401087492648204,1.281,0,0,0,1,0,1,1,SSC_lat_innerW_3_out,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,8.619392886808392,3.05526786124418,1.982,0,0,0,1,0,1,1,SSC_lat_innerH_3_up,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,8.719439419257094,3.2707527003644645,0.395,0,0,0,1,0,1,1,SSC_lat_innerH_3_down,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.075767280915475,-0.7110819774513466,1.1315030034983362,0,0,0,1,0,1,1,SSC_lat_innerH_2_up,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,10.223444917851925,-0.7110819774513466,-0.1343229930422467,0,0,0,1,0,1,1,SSC_lat_innerH_2_down,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,6.082756083573594,-1.07,0.9706523245426686,0,0,0,1,0,1,1,SSC_lat_innerH_1_up,,vtkMRMLScalarVolumeNode3
+vtkMRMLMarkupsFiducialNode_4,6.141317236925115,-1.0851194047098622,-0.7118123116380914,0,0,0,1,0,1,1,SSC_lat_innerH_1_down,,vtkMRMLScalarVolumeNode3
