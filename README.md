@@ -19,5 +19,6 @@ Formato: `.npz` comprimido (chave `a`), volumes contínuos em float16, máscaras
 | `dti_0.8mm/` | idem | afim da FA original |
 | `edlow_exvivo/` | MNI | ver `edlow_exvivo/afins.json` |
 | `hcp1065_tratos/`, `atag_7t/`, `allen_3d_2020/` | MNI | pontos em mm / NIfTI originais |
+| `bollmann_tof140/` | sujeito 2 de Bollmann 2022 | 1092×1456×140 a 0,14 mm, afim em `afim.json` |
 
 Para recriar do zero: `scripts/fetch.sh` (Lüsebrink, extração por faixa de bytes do tar), depois os scripts de segmentação.

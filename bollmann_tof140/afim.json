@@ -1,0 +1,75 @@
+{
+ "afim": [
+  [
+   0.14010989665985107,
+   0.0,
+   0.0,
+   -75.76412963867188
+  ],
+  [
+   0.0,
+   0.14010989665985107,
+   0.0,
+   -65.555419921875
+  ],
+  [
+   0.0,
+   0.0,
+   0.1399993896484375,
+   23.03510093688965
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "voxel_mm": [
+  0.14010989665985107,
+  0.14010989665985107,
+  0.1399993896484375
+ ],
+ "index": {
+  "bollmann_tof140/tof_140um": {
+   "shape": [
+    1092,
+    1456,
+    140
+   ],
+   "dtype": "float16",
+   "files": [
+    "bollmann_tof140/tof_140um.parte0.npz",
+    "bollmann_tof140/tof_140um.parte1.npz",
+    "bollmann_tof140/tof_140um.parte2.npz",
+    "bollmann_tof140/tof_140um.parte3.npz",
+    "bollmann_tof140/tof_140um.parte4.npz"
+   ],
+   "note": "Bollmann 2022, sujeito 2: TOF 7T de 140 µm, lâmina axial de ~2 cm (espaço do sujeito)"
+  },
+  "bollmann_tof140/arterias_seg": {
+   "shape": [
+    1092,
+    1456,
+    140
+   ],
+   "dtype": "bool",
+   "files": [
+    "bollmann_tof140/arterias_seg.npz"
+   ],
+   "note": "segmentação dos autores"
+  },
+  "bollmann_tof140/veias_seg": {
+   "shape": [
+    1092,
+    1456,
+    140
+   ],
+   "dtype": "bool",
+   "files": [
+    "bollmann_tof140/veias_seg.npz"
+   ],
+   "note": "segmentação dos autores"
+  }
+ }
+}
